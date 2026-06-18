@@ -2,8 +2,11 @@
 # WhatsApp : +6285227746673
 # IG : @olahdatasemarang_
 # Hybrid model with structural shift (permits covariate-specific treatment effects) Use hybrid (endogenous) With (In) R Software
-install.packages("fdid")
-library("fdid")
+install.packages("remotes")
+remotes::install_github("cran/endogenous")
+library("endogenous")
+library("hybrid")
+require(mvtnorm)
 # Estimate Hybrid model with structural shift (permits covariate-specific treatment effects) Use hybrid (endogenous) With (In) R Software
 hybrid = read.csv("https://raw.githubusercontent.com/timbulwidodostp/hybrid/main/hybrid/hybrid.csv",sep = ";")
 Y <- hybrid$Y
