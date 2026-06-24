@@ -1,6 +1,8 @@
 # hybrid
 Hybrid model with structural shift (permits covariate-specific treatment effects) Use hybrid (endogenous) With (In) R Software
 
+https://www.youtube.com/watch?v=2dfd1TC2TUU
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
